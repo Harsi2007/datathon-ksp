@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "53651000000018001",
+      "name": "DATATHON-KSP",
+      "domain": {
+        "id": "50043931767",
+        "name": "datathon-ksp-60077366356.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60077366356",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
