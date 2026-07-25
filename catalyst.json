@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "targets": [
+      "fir-api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}
